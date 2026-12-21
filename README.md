@@ -18,3 +18,4 @@ Stable Diffusion v1-5 модель для генерації зображень
 
 Посилання на модель, яка отримана в результаті застосування техніки DreamBooth https://huggingface.co/andriy27/Model_for_animated_dogs
 
+Датасет, який використовується для донавчання моделі:  https://huggingface.co/datasets/andriy27/course_project
