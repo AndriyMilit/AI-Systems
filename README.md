@@ -16,3 +16,5 @@ Stable Diffusion v1-5 модель для генерації зображень
 
 За основу використано модель Stable Diffusion, а саме runwayml/stable-diffusion-v1-5. Для навчання моделі використано техніку DreamBoth  за допомогою спеціальної форми тонкого налаштування або fine-tunning. Використано такі бібліотеки як diffusers для роботи з дифузійними моделями і transformers для роботи з текстовим кодувальником CLIP.
 
+Посилання на модель, яка отримана в результаті застосування техніки DreamBooth https://huggingface.co/andriy27/Model_for_animated_dogs
+
